@@ -1,0 +1,49 @@
+
+# Differential Gene Expression Analysis in Luminal A Breast Cancer
+
+## Project Overview
+This project investigates gene expression differences between Luminal A breast cancer tumour tissue and matched adjacent normal tissue.
+
+## Biological Question
+Which genes show differential expression between Luminal A breast tumour samples and their matched normal tissue?
+
+## Dataset
+- GEO Accession: GSE233242
+- Original study: Tumor circadian clock strength influences metastatic potential and predicts patient prognosis in Luminal A breast cancer.
+- Selected samples: 29 matched tumour-normal pairs (58 samples).
+- Expression data: Processed TPM matrix.
+
+## Methods
+- Data quality checking and filtering
+- Log2(TPM + 1) transformation
+- Paired differential expression analysis using limma
+- Benjamini-Hochberg false discovery rate correction
+- Sensitivity analysis using trend and robust empirical Bayes moderation
+
+## Key Results
+- 14,422 genes retained after filtering.
+- 10,096 genes showed adjusted p-value < 0.05 in the primary analysis.
+- 1,706 genes had adjusted p-value < 0.05 and absolute estimated coefficient > 1.
+
+## Limitations
+- Processed TPM values were used instead of raw integer counts.
+- Bulk tissue data cannot distinguish changes in gene expression within cells from changes in cell composition.
+- Adjacent normal tissue may have field effects.
+- Independent validation was not performed.
+- The high number of significant genes requires cautious interpretation.
+
+## Repository Contents
+- Data: Expression matrix and sample metadata.
+- Results: Differential expression and gene annotation tables.
+- Figures: Volcano plot and heatmap.
+- Report: Written project report.
+- Scripts: Analysis code.
+
+## Tools
+R, limma, pheatmap, ggplot2.
+
+## Reproducibility
+The analysis script and input files are provided in this repository. Run the R script after installing the required R packages.
+
+## Author
+Riya Kumbhare
