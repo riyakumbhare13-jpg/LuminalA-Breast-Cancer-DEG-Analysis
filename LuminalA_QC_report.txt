@@ -1,0 +1,18 @@
+
+LUMINAL A EXPRESSION MATRIX - QC REPORT
+
+Total genes: 15044
+Total samples: 58
+
+Missing/non-numeric values: 0
+Duplicate gene IDs: 0
+Negative expression values: 0
+Zero expression values: 0
+
+Matched patients: 29
+Both groups present for every patient: True
+
+Minimum TPM: 0.0023
+Maximum TPM: 79239.9751
+
+QC checks completed.
