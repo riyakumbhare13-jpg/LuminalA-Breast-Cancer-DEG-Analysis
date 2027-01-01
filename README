@@ -45,5 +45,13 @@ R, limma, pheatmap, ggplot2.
 ## Reproducibility
 The analysis script and input files are provided in this repository. Run the R script after installing the required R packages.
 
+#HOW TO RUN
+install.packages(c("limma", "pheatmap", "ggplot2", "dplyr", "readr"))
+library(limma)
+library(pheatmap)
+library(ggplot2)
+library(dplyr)
+library(readr)
+
 ## Author
 Riya Kumbhare
